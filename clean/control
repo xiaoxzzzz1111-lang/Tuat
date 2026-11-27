@@ -1,0 +1,8 @@
+Package: com.34306.jitmenu
+Name: JIT ImGui Menu (clean)
+Depends: mobilesubstrate
+Version: 2.0-clean
+Architecture: iphoneos-arm
+Description: ImGui overlay menu (da go bo Hack Map va cac ham hook/va bo nho)
+Maintainer: Little 34306
+Author: 34306
